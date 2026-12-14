@@ -15,16 +15,21 @@ struct SweetView: View {
                 RadioButton(title: "Pancake", isSelected: order.sweet == .pancake) {
                     select(.pancake)
                 }
+                Image("pancake").resizable().scaledToFit().frame(width: 40, height: 40)
                 Toggle("King size", isOn: $order.kingSize)
                     .disabled(order.sweet != .pancake)
             }
-            RadioButton(title: "Waffle", isSelected: order.sweet == .waffle) {
-                select(.waffle)
+            HStack(spacing: 16) {
+                RadioButton(title: "Waffle", isSelected: order.sweet == .waffle) {
+                    select(.waffle)
+                }
+                Image("waffle").resizable().scaledToFit().frame(width: 40, height: 40)
             }
             HStack(spacing: 16) {
                 RadioButton(title: "Churros", isSelected: order.sweet == .churros) {
                     select(.churros)
                 }
+                Image("churros").resizable().scaledToFit().frame(width: 40, height: 40)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 Button("-") {
                     order.churrosCount -= 5
