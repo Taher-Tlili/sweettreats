@@ -11,7 +11,9 @@ import SwiftUI
 struct SweetTreatsApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                OrderView()
+            }
         }
     }
 }
