@@ -27,6 +27,11 @@ struct OrderView: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                 Text(priceRepository.totalPrice(of: repository.order), format: .currency(code: "EUR"))
             }
+            NavigationLink(destination: SummaryView(order: repository.order)) {
+                Text("Order")
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.bordered)
         }
         .frame(maxHeight: .infinity, alignment: .top)
         .padding()

@@ -7,4 +7,5 @@
 class Injector {
     static let orderRepository = OrderRepositoryDummyImpl()
     static let priceRepository: PriceRepository = PriceRepositoryDummyImpl()
+    static let messageService: MessageService = MessageServiceImpl()
 }
